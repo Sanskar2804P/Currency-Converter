@@ -57,8 +57,4 @@ Here are some screenshots of the Currency Converter:
 ![App Screenshot](screenshots/scr1.png)
 ![App Screenshot](screenshots/scr2.png)
 
-👤 Author
----------
-Meghasham Nemade
 
-I hope this README provides a comprehensive overview of the Currency Converter project. If you have any questions or need further assistance, feel free to reach out to me at meghashamnemade@gmail.com
